@@ -1,0 +1,5 @@
+{
+  "name": "DzEduGen - Algerian Primary School Resource Generator",
+  "description": "Generate curriculum-aligned worksheets and copybooks for Algerian Primary Schools (1AP-5AP) using Gemini AI.",
+  "requestFramePermissions": []
+}
